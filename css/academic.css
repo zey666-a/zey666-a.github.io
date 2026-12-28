@@ -1,0 +1,147 @@
+/* ---------------------------------------------------------
+   学术主页样式（配合 layout/home.ejs 使用）
+   配色沿用 mokusei 暗色主题：
+   背景 #151515 / 正文 #9c9c9c / 强调蓝 #2d65c3 / 链接橙 #f78240
+   --------------------------------------------------------- */
+
+.academic-profile {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px 0 26px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #404040;
+}
+
+.academic-avatar {
+    width: 128px;
+    height: 128px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #404040;
+    background: #2d65c3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.academic-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.academic-avatar span {
+    font-size: 44px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.academic-name {
+    margin: 0 0 8px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #e8e8e8;
+}
+
+.academic-affil {
+    margin: 0 0 14px;
+    font-size: 15px;
+    color: #9c9c9c;
+}
+
+.academic-affil i {
+    margin-right: 6px;
+    color: #2d65c3;
+}
+
+.academic-links a {
+    display: inline-block;
+    margin: 0 12px 8px 0;
+    padding: 5px 12px;
+    font-size: 13px;
+    color: #c2c2c2;
+    border: 1px solid #404040;
+    border-radius: 3px;
+    transition: color .2s, border-color .2s;
+}
+
+.academic-links a:hover {
+    color: #f78240;
+    border-color: #f78240;
+    text-decoration: none;
+}
+
+.academic-links i {
+    margin-right: 6px;
+}
+
+/* 正文排版 */
+.academic-content h2 {
+    margin: 36px 0 16px;
+    padding-bottom: 8px;
+    font-size: 1.5em;
+    color: #2d65c3;
+    border-bottom: 1px solid #404040;
+}
+
+.academic-content h3 {
+    margin: 24px 0 10px;
+    font-size: 1.15em;
+    color: #e0e0e0;
+}
+
+.academic-content strong {
+    color: #e0e0e0;
+}
+
+.academic-content a {
+    color: #f78240;
+}
+
+.academic-content ul {
+    padding-left: 22px;
+    list-style: disc;
+}
+
+.academic-content ol {
+    padding-left: 22px;
+    list-style: decimal;
+}
+
+.academic-content li {
+    margin: 6px 0;
+}
+
+.academic-content table {
+    width: 100%;
+    margin: 12px 0;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.academic-content th,
+.academic-content td {
+    padding: 8px 12px;
+    text-align: left;
+    border: 1px solid #404040;
+}
+
+.academic-content th {
+    background: #1f1f1f;
+    color: #e0e0e0;
+}
+
+/* 移动端 */
+@media (max-width: 600px) {
+    .academic-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+    .academic-links a {
+        margin: 0 6px 8px;
+    }
+}
